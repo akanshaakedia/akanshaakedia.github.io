@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanshaa Kedia — Brand & Marketing | Pre-Sales | KAM</title>
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --navy: #1B3A6B;
+    --teal: #0E7490;
+    --teal-light: #E1F5EE;
+    --teal-mid: #0F6E56;
+    --gray: #4B5563;
+    --lgray: #6B7280;
+    --border: #E5E7EB;
+    --bg: #ffffff;
+    --bg2: #F9FAFB;
+    --text: #111827;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 48px;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-name { font-size: 15px; font-weight: 600; color: var(--navy); letter-spacing: -0.01em; }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    font-size: 13px; color: var(--lgray); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-cta {
+    font-size: 13px; font-weight: 500; padding: 7px 18px;
+    background: var(--navy); color: #fff; border-radius: 6px;
+    text-decoration: none; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: #152f58; }
+
+  /* ── HERO ── */
+  .hero {
+    max-width: 900px; margin: 0 auto;
+    padding: 72px 48px 56px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 500;
+    background: var(--teal-light); color: var(--teal-mid);
+    padding: 5px 14px; border-radius: 999px; margin-bottom: 20px;
+  }
+  .hero-badge::before {
+    content: ''; width: 7px; height: 7px; border-radius: 50%;
+    background: #10B981; display: inline-block;
+  }
+  .hero h1 {
+    font-size: 46px; font-weight: 700; color: var(--navy);
+    line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 12px;
+  }
+  .hero-tagline {
+    font-size: 16px; color: var(--teal); font-weight: 500; margin-bottom: 8px;
+  }
+  .hero-location { font-size: 14px; color: var(--lgray); margin-bottom: 24px; }
+  .hero-bio {
+    font-size: 15px; color: var(--gray); max-width: 620px;
+    line-height: 1.75; margin-bottom: 28px;
+  }
+  .hero-bio strong { color: var(--text); font-weight: 600; }
+  .role-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+  .pill {
+    font-size: 12px; padding: 5px 14px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--gray); background: var(--bg2);
+  }
+  .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary {
+    font-size: 14px; font-weight: 500; padding: 11px 24px;
+    background: var(--navy); color: #fff; border-radius: 8px;
+    text-decoration: none; transition: background 0.2s;
+  }
+  .btn-primary:hover { background: #152f58; }
+  .btn-secondary {
+    font-size: 14px; padding: 11px 24px;
+    background: #fff; color: var(--navy); border-radius: 8px;
+    border: 1px solid var(--border); text-decoration: none; transition: border-color 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--navy); }
+
+  /* ── STATS ── */
+  .stats {
+    background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    padding: 32px 48px;
+  }
+  .stats-inner {
+    max-width: 900px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .stat-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .stat-val { font-size: 26px; font-weight: 700; color: var(--navy); line-height: 1; }
+  .stat-label { font-size: 12px; color: var(--lgray); margin-top: 6px; }
+
+  /* ── SECTIONS ── */
+  .section {
+    max-width: 900px; margin: 0 auto;
+    padding: 56px 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-label {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--teal); margin-bottom: 28px;
+  }
+
+  /* ── EXPERIENCE ── */
+  .exp-card {
+    border: 1px solid var(--border); border-radius: 12px;
+    padding: 24px 28px; margin-bottom: 16px;
+    transition: border-color 0.2s;
+  }
+  .exp-card:hover { border-color: #9CA3AF; }
+  .exp-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    gap: 16px; margin-bottom: 4px; flex-wrap: wrap;
+  }
+  .exp-title { font-size: 15px; font-weight: 600; color: var(--navy); }
+  .exp-date {
+    font-size: 12px; color: #fff; background: var(--teal);
+    padding: 3px 10px; border-radius: 999px; white-space: nowrap;
+  }
+  .exp-company { font-size: 13px; color: var(--teal); font-weight: 500; margin-bottom: 14px; }
+  .exp-bullets { list-style: none; }
+  .exp-bullets li {
+    font-size: 14px; color: var(--gray);
+    padding: 4px 0 4px 18px; position: relative; line-height: 1.65;
+  }
+  .exp-bullets li::before {
+    content: '▸'; position: absolute; left: 0;
+    color: var(--teal); font-size: 11px; top: 6px;
+  }
+  .exp-bullets li strong { color: var(--text); font-weight: 600; }
+
+  /* ── SKILLS ── */
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .skill-group {
+    background: var(--bg2); border-radius: 10px; padding: 18px 20px;
+  }
+  .skill-group-title {
+    font-size: 12px; font-weight: 600; color: var(--navy);
+    margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill-tag {
+    font-size: 12px; padding: 4px 11px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--border); color: var(--gray);
+  }
+
+  /* ── ACHIEVEMENTS ── */
+  .achieve-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .achieve-card {
+    background: var(--bg2); border-radius: 10px; padding: 20px 22px;
+    border-left: 3px solid var(--teal);
+  }
+  .achieve-num { font-size: 24px; font-weight: 700; color: var(--teal); line-height: 1; }
+  .achieve-head { font-size: 13px; font-weight: 600; color: var(--navy); margin: 6px 0 4px; }
+  .achieve-text { font-size: 13px; color: var(--lgray); line-height: 1.55; }
+
+  /* ── EDUCATION ── */
+  .edu-card {
+    display: flex; justify-content: space-between; align-items: center;
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 12px; gap: 16px; flex-wrap: wrap;
+  }
+  .edu-degree { font-size: 14px; font-weight: 600; color: var(--navy); }
+  .edu-school { font-size: 13px; color: var(--lgray); margin-top: 3px; }
+  .edu-right { text-align: right; }
+  .edu-year { font-size: 12px; color: var(--lgray); }
+  .edu-score { font-size: 14px; font-weight: 600; color: var(--teal); margin-top: 2px; }
+
+  /* ── CERTIFICATIONS ── */
+  .cert-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .cert-card {
+    display: flex; align-items: center; gap: 12px;
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 18px; background: var(--bg2);
+  }
+  .cert-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: var(--navy); display: flex; align-items: center;
+    justify-content: center; font-size: 16px; color: #fff; font-weight: 700;
+  }
+  .cert-name { font-size: 13px; font-weight: 600; color: var(--navy); }
+  .cert-issuer { font-size: 12px; color: var(--lgray); margin-top: 2px; }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--navy); }
+  .contact-inner {
+    max-width: 900px; margin: 0 auto;
+    padding: 56px 48px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 24px;
+  }
+  .contact-left h2 { font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  .contact-left p { font-size: 14px; color: #93C5FD; max-width: 420px; line-height: 1.65; }
+  .contact-chips { display: flex; flex-direction: column; gap: 10px; }
+  .contact-chip {
+    display: flex; align-items: center; gap: 10px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px; padding: 10px 16px;
+  }
+  .chip-icon { font-size: 14px; }
+  .chip-label { font-size: 11px; color: #93C5FD; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+  .chip-val { font-size: 13px; color: #fff; font-weight: 500; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center; padding: 20px;
+    font-size: 12px; color: var(--lgray);
+    border-top: 1px solid var(--border);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 700px) {
+    nav { padding: 12px 20px; }
+    .nav-links { display: none; }
+    .hero { padding: 40px 20px 36px; }
+    .hero h1 { font-size: 32px; }
+    .stats { padding: 24px 20px; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .section { padding: 40px 20px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .achieve-grid { grid-template-columns: 1fr; }
+    .contact-inner { padding: 40px 20px; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <span class="nav-name">Akanshaa Kedia</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="mailto:akanshaakediaa13@gmail.com" class="nav-cta">Hire me</a>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="about">
+  <div class="hero-badge">Open to opportunities</div>
+  <h1>Akanshaa Kedia</h1>
+  <div class="hero-tagline">Brand &amp; Marketing &nbsp;·&nbsp; Pre-Sales &amp; Bid Management &nbsp;·&nbsp; Key Account Management</div>
+  <div class="hero-location">📍 Bengaluru, India &nbsp;·&nbsp; Open to Relocation</div>
+  <p class="hero-bio">
+    <strong>PGDM Marketing professional</strong> with <strong>2+ years</strong> driving enterprise
+    pre-sales and bid strategy at Cognizant, supporting <strong>USD 50M+ Cloud &amp; Infrastructure deals</strong>
+    across APAC. Equally skilled in <strong>brand activation and trade marketing</strong> at Exide Industries.
+    Known for turning technical complexity into compelling commercial narratives that win stakeholders and close deals.
+  </p>
+  <div class="role-pills">
+    <span class="pill">Brand Management</span>
+    <span class="pill">Trade Marketing</span>
+    <span class="pill">Pre-Sales Strategy</span>
+    <span class="pill">Bid &amp; Proposal Management</span>
+    <span class="pill">Key Account Management</span>
+    <span class="pill">Consumer Behaviour</span>
+  </div>
+  <div class="hero-btns">
+    <a href="#contact" class="btn-primary">Get in touch</a>
+    <a href="#experience" class="btn-secondary">View experience</a>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat-card">
+      <div class="stat-val">50+</div>
+      <div class="stat-label">Enterprise RFPs managed</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val">USD 50M</div>
+      <div class="stat-label">Max deal value handled</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val">160</div>
+      <div class="stat-label">Dealers activated at Exide</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val">4</div>
+      <div class="stat-label">Countries coordinated across</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── EXPERIENCE ── -->
+<section class="section" id="experience">
+  <div class="section-label">Work Experience</div>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">Bid Manager &amp; BD Analyst — Cloud &amp; Infrastructure</div>
+      <span class="exp-date">May 2024 – Present</span>
+    </div>
+    <div class="exp-company">Cognizant Technology Solutions &nbsp;·&nbsp; Bengaluru</div>
+    <ul class="exp-bullets">
+      <li>Owned end-to-end <strong>RFP/RFQ and proposal lifecycle</strong> for <strong>50+ enterprise accounts</strong> (up to USD 50M) across Cloud, Network, DevOps, and Security towers — <strong>zero missed deadlines</strong></li>
+      <li>Served as <strong>commercial and narrative bridge</strong> between technical solutioning teams and CXO-level client stakeholders — translated complex architectures into win-ready proposal storylines</li>
+      <li>Built <strong>pricing models, UPT structures</strong>, and license cost estimations with Finance &amp; FP&amp;A; validated commercial assumptions for high-stakes <strong>BFSI and Healthcare deals</strong></li>
+      <li>Managed <strong>multi-geography stakeholder coordination</strong> across India, Singapore, Australia, and China — produced C-suite briefings and governance packs that accelerated deal timelines</li>
+      <li>Functioned as de facto <strong>key account coordinator</strong> for repeat enterprise clients in BFSI, Healthcare, and Retail — building internal champion relationships across delivery, legal, and pricing</li>
+      <li>Instituted <strong>bid governance protocols</strong>: submission matrices, review trackers, and quality checklists — reduced rework and enforced accountability across the proposal team</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">Marketing Intern — Brand &amp; Trade</div>
+      <span class="exp-date">Apr – Jun 2023</span>
+    </div>
+    <div class="exp-company">Exide Industries Ltd. &nbsp;·&nbsp; Kolkata</div>
+    <ul class="exp-bullets">
+      <li>Single-handedly executed Exide's <strong>largest dealer onboarding drive</strong> — activated <strong>160 exclusive SF Batteries dealers</strong> end-to-end (route planning, briefings, VM standards, geo tracking) in under 3 months</li>
+      <li>Brokered and activated <strong>strategic brand partnerships with Cars24 &amp; Spinny</strong> — placed Exide on India's fastest-growing automotive resale platforms, opening a channel to 10M+ buyers</li>
+      <li>Led brand asset execution for <strong>JustDial Brand Connect</strong> national homepage launch — managed budget allocation, legal vetting, and creative submission on time and within budget</li>
+      <li>Conducted a <strong>10-SKU category audit</strong> for Exide Xplore; built a <strong>consumer journey map</strong> and proposed POS &amp; merchandise strategy adopted by the Central Marketing team</li>
+      <li>Embedded with Central Marketing for <strong>Google, ORM, and creative agency sessions</strong> — gained first-hand exposure to media planning and integrated campaign delivery</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section class="section" id="skills" style="background: #F9FAFB;">
+  <div class="section-label">Core Competencies</div>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <div class="skill-group-title">Commercial &amp; Sales</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Pre-Sales Strategy</span>
+        <span class="skill-tag">Bid Management</span>
+        <span class="skill-tag">RFP/RFQ Lifecycle</span>
+        <span class="skill-tag">Key Account Management</span>
+        <span class="skill-tag">Pricing Models</span>
+        <span class="skill-tag">Deal Structuring</span>
+        <span class="skill-tag">Commercial Frameworks</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Brand &amp; Marketing</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Brand Strategy</span>
+        <span class="skill-tag">Trade Marketing</span>
+        <span class="skill-tag">Campaign Management</span>
+        <span class="skill-tag">Consumer Behaviour</span>
+        <span class="skill-tag">Market Research</span>
+        <span class="skill-tag">BTL &amp; ATL</span>
+        <span class="skill-tag">Hyperlocal Activation</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Tools &amp; Enablement</div>
+      <div class="skill-tags">
+        <span class="skill-tag">MS Excel</span>
+        <span class="skill-tag">MS PowerPoint</span>
+        <span class="skill-tag">Google Analytics</span>
+        <span class="skill-tag">Stakeholder Management</span>
+        <span class="skill-tag">Executive Communication</span>
+        <span class="skill-tag">CRM Reporting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACHIEVEMENTS ── -->
+<section class="section" id="achievements">
+  <div class="section-label">Key Achievements</div>
+  <div class="achieve-grid">
+    <div class="achieve-card">
+      <div class="achieve-num">₹400 Cr+</div>
+      <div class="achieve-head">Pipeline managed at Cognizant</div>
+      <div class="achieve-text">50+ enterprise RFPs handled with 100% on-time submission record across all directly owned bids</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-num">Zero</div>
+      <div class="achieve-head">Missed deadlines</div>
+      <div class="achieve-text">Flawless delivery across all bid submissions — 4-country stakeholder ecosystem coordinated seamlessly</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-num">160</div>
+      <div class="achieve-head">Dealers activated in one quarter</div>
+      <div class="achieve-text">Exide's largest-ever dealer onboarding project completed independently end-to-end as a marketing intern</div>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-num">10M+</div>
+      <div class="achieve-head">Buyer reach unlocked</div>
+      <div class="achieve-text">Brand partnerships with Cars24 &amp; Spinny gave Exide a direct digital channel to India's used-car buyers</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EDUCATION ── -->
+<section class="section" id="education" style="background: #F9FAFB;">
+  <div class="section-label">Education</div>
+  <div class="edu-card">
+    <div>
+      <div class="edu-degree">Post Graduate Diploma in Management (PGDM) — Marketing</div>
+      <div class="edu-school">BIMTECH – Birla Institute of Management Technology, Greater Noida &nbsp;·&nbsp; AICTE Approved</div>
+    </div>
+    <div class="edu-right">
+      <div class="edu-year">2022 – 2024</div>
+      <div class="edu-score">CGPA 6.79</div>
+    </div>
+  </div>
+  <div class="edu-card">
+    <div>
+      <div class="edu-degree">Bachelor of Commerce (Honours)</div>
+      <div class="edu-school">St. Xavier's College, Kolkata &nbsp;·&nbsp; Calcutta University</div>
+    </div>
+    <div class="edu-right">
+      <div class="edu-year">2018 – 2021</div>
+      <div class="edu-score">65.70%</div>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top: 36px;">Certifications</div>
+  <div class="cert-row">
+    <div class="cert-card">
+      <div class="cert-icon">G</div>
+      <div>
+        <div class="cert-name">Google Analytics Certification</div>
+        <div class="cert-issuer">Google Analytics Academy</div>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">XL</div>
+      <div>
+        <div class="cert-name">Advanced Microsoft Excel</div>
+        <div class="cert-issuer">Udemy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <h2>Let's connect</h2>
+      <p>Open to roles in Brand Management, Marketing, Pre-Sales, and Key Account Management. Always happy to chat about the right opportunity.</p>
+    </div>
+    <div class="contact-chips">
+      <div class="contact-chip">
+        <span class="chip-icon">✉</span>
+        <div>
+          <div class="chip-label">Email</div>
+          <div class="chip-val">akanshaakediaa13@gmail.com</div>
+        </div>
+      </div>
+      <div class="contact-chip">
+        <span class="chip-icon">📞</span>
+        <div>
+          <div class="chip-label">Phone</div>
+          <div class="chip-val">+91 98360 42476</div>
+        </div>
+      </div>
+      <div class="contact-chip">
+        <span class="chip-icon">📍</span>
+        <div>
+          <div class="chip-label">Location</div>
+          <div class="chip-val">Bengaluru, India · Open to Relocation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Akanshaa Kedia &nbsp;·&nbsp; Brand &amp; Marketing &nbsp;·&nbsp; Pre-Sales &nbsp;·&nbsp; Key Account Management
+</footer>
+
+</body>
+</html>
